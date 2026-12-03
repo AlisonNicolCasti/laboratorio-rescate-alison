@@ -1,0 +1,1 @@
+Borrador completo: reviso el área de preparación con git diff --staged antes de confirmar.
